@@ -1,0 +1,5 @@
+Name: Gracie
+Position: hl, cl
+Work Days: mon(close), tue(close), wed(close), thu, fri(close), sat
+Employment: part
+Max Hours (per week): 48

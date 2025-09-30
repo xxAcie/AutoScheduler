@@ -1,0 +1,5 @@
+Name: Averie
+Position: cl
+Work Days: wed(close), fri(close), sun(close)
+Employment: part
+Max Hours (per week): 24

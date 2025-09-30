@@ -1,0 +1,5 @@
+Name: Alexandria
+Position: hl, cl, ca
+Work Days: mon, tue, wed, thu, fri, sat
+Employment: full
+Max Hours (per week): 48
